@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire Bancaire</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="container">
+    <header>
+        <h1 class="text-center text-success">Formulaire Bancaire</h1>
+    </header>
+
+    <!--Formulaire Dans Un Tableau-->
+
+    <form id="formBank" method="post" class="d-flex flex-column">
+
+        <table class="table-bordered border-black m-auto container">
+            <tr class="">
+                <td class="label">Nom :</td>
+                <td class="champ">
+                    <input type="text" id="firstName" name="nom" class="inputInfo">
+                </td>
+                <td class="obligatoire" id="errorFirstName"></td>
+            </tr>
+
+            <tr class="col-12">
+                <td class="label">Prénom :</td>
+                <td class="champ">
+                    <input type="text" id="lastName" name="prenom" class="inputInfo">
+                </td>
+                <td class="obligatoire" id="errorLastName"></td>
+            </tr>
+
+            <tr>
+                <td class="label">Date de Naissance :</td>
+                <td class="champ">
+                    <input id="birthday" name="naissance" placeholder="dd/mm/aaaa" class="inputInfo">
+                </td>
+                <td class="obligatoire" id="errorBirthday"></td>
+            </tr>
+
+            <tr>
+                <td class="label">Email :</td>
+                <td class="champ">
+                    <input type="email" id="email" name="email" class="inputInfo">
+                </td>
+                <td class="obligatoire" id="errorEmail"></td>
+            </tr>
+
+            <tr>
+                <td class="label">Code Confidentiel :</td>
+                <td class="champ">
+                    <input type="text" id="code" name="code" placeholder="FR12345ABCx" class="inputInfo">
+                </td>
+                <td class="obligatoire" id="errorCode"></td>
+            </tr>
+
+            <tr>
+                <td class="boutons"><input type="submit" value="Envoyer"></td>
+                <td class="boutons"><input type="reset" value="Effacer" id="reset"></td>
+            </tr>
+        </table>
+    </form>
+
+    <!--Fenêtre modale BootStrap-->
+    
+    <div class="modal" tabindex="-1" id="maModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Formulaire Bancaire</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Vos données sont valides, elles vont être transmises sur nos serveurs pour traitement. <br> Nous
+                        sommes ravis de vous compter parmi nos nouveaux clients.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+/*Changement du fond par une image*/
+
+body {
+    background-image: url(../image/fond.png);
+}
+
+/*h1 Formulaire Bancaire*/
+
+header h1 {
+    background-color: #999592;
+    opacity: 0.9;
+    font-weight: 800;
+    border: 2px solid black;
+    border-top: none;
+}
+
+/*MODIFICATION Form & Tableau*/
+/*Background tableau*/
+
+form table {
+    background-color: #999592;
+    opacity: 0.9;
+}
+
+/*Label Nom, prénom, Email etc..*/
+
+.label {
+    padding: 10px;
+    color: green;
+    font-weight: 800;
+}
+
+/*Padding des différents champs*/
+
+table td  {
+    padding: 15px;
+}
+
+/*inputInfo = deuxième colonne du tableau*/
+
+.inputInfo {
+    display: block;
+    margin: auto;
+    width: 200px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid green;
+}
+
+
+/*Boutons Envoyer & Effacer*/
+
+.boutons input {
+    display: block;
+    margin: auto;
+    border: 1px solid white;
+    color: white;
+    background-color: green;
+}
+
+/*TD pour les champs obligatoire */
+.obligatoire {
+    color: red;
+    width: 250px; 
+}
+
+
+/*MODIFICATION de la Modale*/
+
+.modal-title {
+    background-color: #999592;
+    color: green;
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+    opacity: 0.9;
+    font-weight: 800;
+    border: 2px solid black;
+}
+
+.modal-body,
+.modal-footer {
+    text-align: center;
+}
